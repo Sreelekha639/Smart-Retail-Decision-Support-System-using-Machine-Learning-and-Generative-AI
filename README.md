@@ -1,0 +1,2 @@
+# Smart-Retail-Decision-Support-System-using-Machine-Learning-and-Generative-AI
+This project analyzes retail sales data using AI and GenAI techniques. It performs data cleaning, exploratory analysis, sales prediction, and classification using Random Forest models. It also generates business insights, recommendations, and Q&amp;A support, helping retailers make smarter, faster, and more informed decisions.
